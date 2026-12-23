@@ -1,0 +1,11 @@
+ru.bgtu.schedule.test.app-sqlite-2.4.0-0 C:\Users\iluab\.gradle\caches\8.9\transforms\27a272c9de726d4b6940ff5af1e02bff\transformed\sqlite-2.4.0\res
+ru.bgtu.schedule.test.app-core-runtime-2.2.0-1 C:\Users\iluab\.gradle\caches\8.9\transforms\288b87d66ec79f4e06d77d5b14fb6aab\transformed\core-runtime-2.2.0\res
+ru.bgtu.schedule.test.app-room-runtime-2.6.1-2 C:\Users\iluab\.gradle\caches\8.9\transforms\470c6cdf6506c0b1b7763278765866c4\transformed\room-runtime-2.6.1\res
+ru.bgtu.schedule.test.app-sqlite-framework-2.4.0-3 C:\Users\iluab\.gradle\caches\8.9\transforms\4aa68797131e1d3c47f7e9ac2b54abc8\transformed\sqlite-framework-2.4.0\res
+ru.bgtu.schedule.test.app-room-testing-2.6.1-4 C:\Users\iluab\.gradle\caches\8.9\transforms\50dbe13a35e95ded309308f7820b2109\transformed\room-testing-2.6.1\res
+ru.bgtu.schedule.test.app-annotation-experimental-1.4.0-5 C:\Users\iluab\.gradle\caches\8.9\transforms\ce835f14f8c8ded28000f3aa1eb5ee21\transformed\annotation-experimental-1.4.0\res
+ru.bgtu.schedule.test.app-core-1.6.1-6 C:\Users\iluab\.gradle\caches\8.9\transforms\df117f97eb1554a166d0367994412058\transformed\core-1.6.1\res
+ru.bgtu.schedule.test.app-androidTest-7 C:\Users\iluab\Documents\PCS\Проекты\Android\PCS\app\build\generated\res\resValues\androidTest\debug
+ru.bgtu.schedule.test.app-mergeDebugAndroidTestResources-8 C:\Users\iluab\Documents\PCS\Проекты\Android\PCS\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+ru.bgtu.schedule.test.app-mergeDebugAndroidTestResources-9 C:\Users\iluab\Documents\PCS\Проекты\Android\PCS\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+ru.bgtu.schedule.test.app-debugAndroidTest-10 C:\Users\iluab\Documents\PCS\Проекты\Android\PCS\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

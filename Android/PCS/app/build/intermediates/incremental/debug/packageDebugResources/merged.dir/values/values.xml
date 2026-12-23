@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent">#2563EB</color>
+    <color name="background">#F8FAFC</color>
+    <color name="badge_cancel_bg">#FEF2F2</color>
+    <color name="badge_cancel_text">#DC2626</color>
+    <color name="badge_stream_bg">#ECFDF5</color>
+    <color name="badge_stream_text">#059669</color>
+    <color name="border">#E2E8F0</color>
+    <color name="primary">#1E3A8A</color>
+    <color name="primary_dark">#0F172A</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <style name="Theme.BgtuSchedule" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="android:forceDarkAllowed" ns1:targetApi="q">false</item>
+        
+        <item name="android:textColorPrimary">#111827</item>
+        <item name="android:textColorSecondary">#4B5563</item>
+    </style>
+</resources>

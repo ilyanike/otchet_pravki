@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "ru.bgtu.schedule.test.app-mergeDebugAndroidTestResources-8:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\iluab\\.gradle\\caches\\8.9\\transforms\\df117f97eb1554a166d0367994412058\\transformed\\core-1.6.1\\res\\values\\values.xml",
+                    "from": {
+                        "startLines": "4,11",
+                        "startColumns": "0,0",
+                        "startOffsets": "142,510",
+                        "endLines": "10,17",
+                        "endColumns": "8,8",
+                        "endOffsets": "509,875"
+                    },
+                    "to": {
+                        "startLines": "2,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,427",
+                        "endLines": "8,15",
+                        "endColumns": "8,8",
+                        "endOffsets": "422,792"
+                    }
+                }
+            ]
+        }
+    ]
+}

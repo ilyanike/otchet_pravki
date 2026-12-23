@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/drawable_bg_search_field.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/drawable/bg_search_field.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/drawable_bg_stream_chip.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/drawable/bg_stream_chip.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/drawable_bg_time_badge.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/drawable/bg_time_badge.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/drawable_bg_header_gradient.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/drawable_bg_cancel_chip.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/drawable/bg_cancel_chip.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/layout_item_lesson.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/layout/item_lesson.xml"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "ru.bgtu.schedule.app-debug-38:/drawable_bg_room_chip.xml.flat",
+        "source": "ru.bgtu.schedule.app-main-40:/drawable/bg_room_chip.xml"
+    }
+]

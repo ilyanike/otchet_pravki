@@ -1,0 +1,68 @@
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfoInputs.cache
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfo.cs
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.CoreCompileInputs.cache
+C:\Collage\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.exe
+C:\Collage\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.deps.json
+C:\Collage\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.runtimeconfig.json
+C:\Collage\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Collage\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\refint\PmSchedule.Desktop.dll
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.genruntimeconfig.cache
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\ref\PmSchedule.Desktop.dll
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.MainForm.resources
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.GenerateResource.cache
+C:\Collage\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedu.4393F324.Up2Date
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.exe
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.deps.json
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.runtimeconfig.json
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.MainForm.resources
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.GenerateResource.cache
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfoInputs.cache
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfo.cs
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.CoreCompileInputs.cache
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\refint\PmSchedule.Desktop.dll
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.genruntimeconfig.cache
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\ref\PmSchedule.Desktop.dll
+C:\Collage\PM0101 4\PM0101\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedu.4393F324.Up2Date
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.exe
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.deps.json
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.runtimeconfig.json
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.MainForm.resources
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.GenerateResource.cache
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfoInputs.cache
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfo.cs
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.CoreCompileInputs.cache
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\refint\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.genruntimeconfig.cache
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\ref\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\ПОЛНОСТЬЮ РАБОЧИЙ ПРОЕКТ\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedu.4393F324.Up2Date
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.exe
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.deps.json
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.runtimeconfig.json
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\bin\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.MainForm.resources
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.GenerateResource.cache
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfoInputs.cache
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.AssemblyInfo.cs
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.csproj.CoreCompileInputs.cache
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\refint\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.pdb
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedule.Desktop.genruntimeconfig.cache
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\ref\PmSchedule.Desktop.dll
+C:\Users\iluab\Documents\PCS\Проекты\Desktop\artifacts\obj\Debug\net10.0-windows\PmSchedu.4393F324.Up2Date
